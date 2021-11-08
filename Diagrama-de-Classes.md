@@ -24,4 +24,10 @@
 
 # Diagrama de classes do projeto
 
+* Diagrama do monolito
+
 <img src="https://udeyou.s3.sa-east-1.amazonaws.com/diagramaclasses.png">
+
+* Diagrama do microserviço
+
+<img src="https://udeyou.s3.sa-east-1.amazonaws.com/diagramaclasse-micro.png">
