@@ -28,6 +28,6 @@
 
 <img src="https://udeyou.s3.sa-east-1.amazonaws.com/diagramaclasses.png">
 
-* Diagrama do microserviço
+* Diagrama de classes do microserviço
 
-<img src="https://udeyou.s3.sa-east-1.amazonaws.com/diagramaclasse-micro.png">
+<img src="https://udeyou.s3.sa-east-1.amazonaws.com/diagramaclasse-micropng.png">
